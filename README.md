@@ -11,7 +11,7 @@
 | 1 | `01_strings_and_input.py` | Strings, concatenation, type conversion, `input()` |
 | 2 | `02_lists_and_tuples.py` | Creating and indexing lists and tuples, mutability |
 | 3 | `03_data_types_in_a_list.py` | Looping over mixed data types with `type()` |
-| 4 | `04_car_fleet_inventory.py` | Reading `car_fleet.csv` with the `csv` module into a list of dictionaries |
+| 4 | `04_car_fleet_inventory.py` | Reading `car_fleet.csv` with `csv.DictReader` into a list of dictionaries, using `pathlib` for the file path |
 | 5 | `05_post_office_conditionals.py` | `if` / `elif` / `else` for a menu-driven service |
 | 6 | `06_guess_the_number.py` | `while` loop game using the `random` module |
 | 7 | `07_count_to_ten.py` | `for` loop with `range()` |

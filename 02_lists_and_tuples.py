@@ -1,25 +1,31 @@
-myFruitList = ["apple", "banana", "cherry"]
-print(myFruitList)
-print(type(myFruitList))
-print(myFruitList[0])
-print(myFruitList[1])
-print(myFruitList[2])
-myFruitList[2] = "orange"
+"""Exercise 2: Python's core collections: list, tuple and dictionary."""
 
-myFinalAnswerTuple = ("apple", "banana", "pineapple")
-print(myFinalAnswerTuple)
-print(type(myFinalAnswerTuple))
-print(myFinalAnswerTuple[0])
-print(myFinalAnswerTuple[1])
-print(myFinalAnswerTuple[2])
+# Lists are mutable: items can be changed after creation.
+my_fruit_list = ["apple", "banana", "cherry"]
+print(my_fruit_list)
+print(type(my_fruit_list))
+print(my_fruit_list[0])
+print(my_fruit_list[1])
+print(my_fruit_list[2])
 
+my_fruit_list[2] = "orange"
+print(my_fruit_list)
 
-myFavoriteFruitDictionary = {
-  "Akua" : "apple",
-  "Saanvi" : "banana",
-  "Paulo" : "pineapple"
+# Tuples are immutable: assigning to an index would raise a TypeError.
+my_final_answer_tuple = ("apple", "banana", "pineapple")
+print(my_final_answer_tuple)
+print(type(my_final_answer_tuple))
+print(my_final_answer_tuple[0])
+print(my_final_answer_tuple[1])
+print(my_final_answer_tuple[2])
+
+# Dictionaries map keys to values; look values up by key, not position.
+my_favorite_fruit_dictionary = {
+    "Akua": "apple",
+    "Saanvi": "banana",
+    "Paulo": "pineapple",
 }
 
-print(myFavoriteFruitDictionary["Akua"])
-print(myFavoriteFruitDictionary["Saanvi"])
-print(myFavoriteFruitDictionary["Paulo"])
+print(my_favorite_fruit_dictionary["Akua"])
+print(my_favorite_fruit_dictionary["Saanvi"])
+print(my_favorite_fruit_dictionary["Paulo"])
